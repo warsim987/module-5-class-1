@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="Result"></p>
+    <script>
+        function addition(a, b) {
+            return a + b
+        }
+        function subtraction(a, b) {
+            return a - b
+        }
+        function multiplication(a, b) {
+            return a * b
+        }
+        function divition(a, b) {
+            return a / b
+        }
+        function DisplayResult() {
+            var result = addition(10, 20)
+            document.write(result)
+            document.write("<br>")
+            var result1 = subtraction(10, 20)
+            document.write(result1)
+            document.write("<br>")
+            var result2 = multiplication(10, 20)
+            document.write(result2)
+            document.write("<br>")
+            var result3 = divition(10, 20)
+            document.write(result3)
+        }
+        DisplayResult()
+    </script>
+</body>
+
+</html>

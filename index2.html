@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>JavaScript Functions</h2>
+    <p>Do a calculation and then dislay the result.</p>
+    <p id="Para"></p>
+    <script>
+        function addition(a, b) {
+            return a + b
+        }
+        function average(a, b) {
+            sum = addition(a, b)
+            result = sum / 2
+            return (result)
+        }
+        var result = average(6, 86)
+        document.getElementById("Para").innerHTML = result
+    </script>
+</body>
+
+</html>

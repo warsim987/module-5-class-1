@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>JavaScript Array Methods</h2>
+    <h2>Join and crop are the 2 Array methods</h2>
+    <p>Join method joins areas into the string and crop method removes it from the string.</p>
+    <p id="MyJoin"></p>
+    <p id="MyFirstCrop"></p>
+    <p id="MySecondCrop"></p>
+    <script>
+        var fruits = ["Banana", "Apple", "Orange", "Pear", "Mango", "Grapes", "Kiwi"]
+        document.getElementById("MyJoin").innerHTML = fruits.join(" * ")
+        document.getElementById("MyFirstCrop").innerHTML = fruits.pop()
+        document.getElementById("MySecondCrop").innerHTML = fruits
+    </script>
+</body>
+
+</html>
